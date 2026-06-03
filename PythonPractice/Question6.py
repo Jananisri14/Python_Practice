@@ -1,0 +1,5 @@
+print("Calculate BMI")
+weight=float(input("Enter Weight in Kgs"))
+height=float(input("Enter height in meters"))
+BMI=float(weight/(height*height))
+print(f"BMI:{BMI:2f}")
